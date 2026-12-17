@@ -4,6 +4,7 @@
 
 flöde~ is a six-pod sampler, generative sequencer, audio mangler and looper built around a shared master clock/BPM. The project evolves the character and workflow of the original I Am The Mighty Jungulator into a cleaner, more robust Max/MSP / Max for Live / standalone instrument.
 
+# Development has moved to branch: cpp-pod-v0 - building it with C architecture with JUSE framework. Focusing on a more stable, standalone version as opposed to dependencies for ex. MaxMSP and additional libraries
 ---
 
 # 🎛️ DEVELOPMENT COCKPIT
